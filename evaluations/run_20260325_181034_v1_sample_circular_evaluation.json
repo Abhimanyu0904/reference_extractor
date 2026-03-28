@@ -1,0 +1,257 @@
+{
+  "extraction_metrics": {
+    "precision": 0.2667,
+    "recall": 0.4706,
+    "f1": 0.3404,
+    "tp": 8,
+    "fp": 22,
+    "fn": 9,
+    "total_predictions": 30,
+    "total_gold": 17,
+    "matching_strategy": "reference_based (page + fuzzy title + fuzzy identifier)",
+    "title_threshold": 85.0,
+    "identifier_threshold": 92.0
+  },
+  "field_metrics": {
+    "field_accuracies": {
+      "title": {
+        "accuracy": 1.0,
+        "correct": 8,
+        "total_matched": 8
+      },
+      "document_type": {
+        "accuracy": 0.75,
+        "correct": 6,
+        "total_matched": 8
+      },
+      "identifier": {
+        "accuracy": 1.0,
+        "correct": 8,
+        "total_matched": 8
+      },
+      "date": {
+        "accuracy": 1.0,
+        "correct": 8,
+        "total_matched": 8
+      },
+      "source_page": {
+        "accuracy": 1.0,
+        "correct": 8,
+        "total_matched": 8
+      }
+    },
+    "note": "Computed on matched reference pairs only"
+  },
+  "candidate_detector_metrics": null,
+  "error_analysis": {
+    "false_positives": [
+      {
+        "title": "Custodian Regulations",
+        "identifier": "9 (f)",
+        "page": 1,
+        "evidence": "Regulation 9 (f) of Custodian Regulations"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": "13",
+        "page": 2,
+        "evidence": "Regulation 13 of Custodian Regulations"
+      },
+      {
+        "title": "SEBI (Custodian) Regulations, 1996",
+        "identifier": "7(1)",
+        "page": 2,
+        "evidence": "Regulation 7(1) of SEBI (Custodian) Regulations, 1996"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": null,
+        "page": 2,
+        "evidence": "Custodian Regulations"
+      },
+      {
+        "title": "relevant regulations",
+        "identifier": null,
+        "page": 2,
+        "evidence": "under the relevant regulations"
+      },
+      {
+        "title": "SEBI Circular",
+        "identifier": "CIR/MIRSD/5/2013",
+        "page": 3,
+        "evidence": "SEBI Circular no. CIR/MIRSD/5/2013 dated August 27, 2013"
+      },
+      {
+        "title": "SEBI Circular",
+        "identifier": "CIR/MIRSD/24/2011",
+        "page": 3,
+        "evidence": "SEBI Circular CIR/MIRSD/24/2011 dated 15 Dec 2011"
+      },
+      {
+        "title": "Custodian Master Circular",
+        "identifier": "Chapter III",
+        "page": 3,
+        "evidence": "Chapter III of the Custodian Master Circular"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": "19B",
+        "page": 4,
+        "evidence": "Regulation 19B in the Custodian Regulations"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": null,
+        "page": 4,
+        "evidence": "Custodian Regulations"
+      },
+      {
+        "title": "listing requirements",
+        "identifier": null,
+        "page": 5,
+        "evidence": "compliance with listing and other legal requirements relating to financial statements"
+      },
+      {
+        "title": "regulatory provisions",
+        "identifier": null,
+        "page": 5,
+        "evidence": "adherence to regulatory provisions etc."
+      },
+      {
+        "title": "Suspicious Transaction Reporting",
+        "identifier": null,
+        "page": 6,
+        "evidence": "Suspicious Transaction Reporting (STR) to Financial Intelligence Unit (FIU)"
+      },
+      {
+        "title": "SEBI",
+        "identifier": null,
+        "page": 7,
+        "evidence": "fulfill all other requirements as specified by SEBI from time to time"
+      },
+      {
+        "title": "SEBI",
+        "identifier": null,
+        "page": 7,
+        "evidence": "Seamless portability of its clients to other SEBI registered Custodians"
+      },
+      {
+        "title": "SEBI/MIIs",
+        "identifier": null,
+        "page": 7,
+        "evidence": "under the supervision of SEBI/MIIs"
+      },
+      {
+        "title": "BCP and SOP on Disaster Recovery",
+        "identifier": null,
+        "page": 8,
+        "evidence": "the implementation of the BCP and SOP on Disaster Recovery (DR)"
+      },
+      {
+        "title": "Audit",
+        "identifier": "mandated annual Audit",
+        "page": 8,
+        "evidence": "The Auditor, while covering the BCP-DR as a part of mandated annual Audit"
+      },
+      {
+        "title": "this Circular",
+        "identifier": null,
+        "page": 9,
+        "evidence": "The provisions of this Circular, except for the following, shall come into force with effect from Ma..."
+      },
+      {
+        "title": "this Circular",
+        "identifier": "Para 5.4.1",
+        "page": 9,
+        "evidence": "The framework for orderly wind down, in terms of provisions of Para 5.4.1 of this Circular, shall be..."
+      },
+      {
+        "title": "this Circular",
+        "identifier": "Para 5.5.4",
+        "page": 9,
+        "evidence": "DRS shall be set up in compliance with the directions at Para 5.5.4 of this Circular on or before Ma..."
+      },
+      {
+        "title": "SEBI (Custodian) Regulations",
+        "identifier": "Regulations 9(f), 13 and 19B",
+        "page": 10,
+        "evidence": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+      }
+    ],
+    "false_negatives": [
+      {
+        "title": "Custodian Regulations",
+        "identifier": "Regulation 9(f)",
+        "page": 1,
+        "evidence": "Regulation 9 (f) of Custodian Regulations"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": "Regulation 13",
+        "page": 2,
+        "evidence": "clauses (i) and (ii) of Regulation 13 of Custodian Regulations"
+      },
+      {
+        "title": "SEBI (Custodian) Regulations",
+        "identifier": "Regulation 7(1)",
+        "page": 2,
+        "evidence": "Regulation 7(1) of SEBI (Custodian) Regulations, 1996"
+      },
+      {
+        "title": "SEBI Circular",
+        "identifier": "Circular CIR/MIRSD/5/2013",
+        "page": 3,
+        "evidence": "SEBI Circular no. CIR/MIRSD/5/2013 dated August 27, 2013"
+      },
+      {
+        "title": "SEBI Circular",
+        "identifier": "Circular CIR/MIRSD/24/2011",
+        "page": 3,
+        "evidence": "SEBI Circular CIR/MIRSD/24/2011 dated 15 Dec 2011"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": "Regulation 19B",
+        "page": 4,
+        "evidence": "Regulation 19B in the Custodian Regulations"
+      },
+      {
+        "title": "SEBI (Custodian) Regulations",
+        "identifier": "Regulation 9(f)",
+        "page": 10,
+        "evidence": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+      },
+      {
+        "title": "SEBI (Custodian) Regulations",
+        "identifier": "Regulation 13",
+        "page": 10,
+        "evidence": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+      },
+      {
+        "title": "SEBI (Custodian) Regulations",
+        "identifier": "Regulation 19B",
+        "page": 10,
+        "evidence": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+      }
+    ],
+    "false_positives_count": 22,
+    "false_negatives_count": 9,
+    "field_mismatches": {
+      "document_type": [
+        {
+          "predicted": "circular",
+          "gold": "master circular",
+          "page": 3
+        },
+        {
+          "predicted": "circular",
+          "gold": "master circular",
+          "page": 9
+        }
+      ]
+    },
+    "field_mismatch_counts": {
+      "document_type": 2
+    }
+  }
+}

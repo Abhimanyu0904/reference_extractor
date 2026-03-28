@@ -1,0 +1,142 @@
+{
+    "pdf_name": "sample_circular.pdf",
+    "annotation_version": "v1",
+    "references": [
+        {
+            "title": "SEBI (Custodian) Regulations",
+            "document_type": "regulation",
+            "identifier": null,
+            "date": "1996",
+            "source_page": 1,
+            "evidence_text": "SEBI (Custodian) Regulations, 1996 (Custodian Regulations)"
+        },
+        {
+            "title": "notification",
+            "document_type": "notification",
+            "identifier": null,
+            "date": "September 18, 2025",
+            "source_page": 1,
+            "evidence_text": "notification dated September 18, 2025"
+        },
+        {
+            "title": "Custodian Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 9(f)",
+            "date": null,
+            "source_page": 1,
+            "evidence_text": "Regulation 9 (f) of Custodian Regulations"
+        },
+        {
+            "title": "Banking Regulations Act",
+            "document_type": "act",
+            "identifier": null,
+            "date": "1949",
+            "source_page": 1,
+            "evidence_text": "Banking Regulations Act, 1949"
+        },
+        {
+            "title": "Custodian Regulations",
+            "document_type": "regulation",
+            "identifier": null,
+            "date": null,
+            "source_page": 2,
+            "evidence_text": "under the Custodian Regulations"
+        },
+        {
+            "title": "Custodian Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 13",
+            "date": null,
+            "source_page": 2,
+            "evidence_text": "clauses (i) and (ii) of Regulation 13 of Custodian Regulations"
+        },
+        {
+            "title": "SEBI (Custodian) Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 7(1)",
+            "date": "1996",
+            "source_page": 2,
+            "evidence_text": "Regulation 7(1) of SEBI (Custodian) Regulations, 1996"
+        },
+        {
+            "title": "SEBI Circular",
+            "document_type": "circular",
+            "identifier": "Circular CIR/MIRSD/5/2013",
+            "date": "August 27, 2013",
+            "source_page": 3,
+            "evidence_text": "SEBI Circular no. CIR/MIRSD/5/2013 dated August 27, 2013"
+        },
+        {
+            "title": "SEBI Circular",
+            "document_type": "circular",
+            "identifier": "Circular CIR/MIRSD/24/2011",
+            "date": "15 Dec 2011",
+            "source_page": 3,
+            "evidence_text": "SEBI Circular CIR/MIRSD/24/2011 dated 15 Dec 2011"
+        },
+        {
+            "title": "SEBI’s Master Circular",
+            "document_type": "master circular",
+            "identifier": "Chapter III",
+            "date": "May 10, 2024",
+            "source_page": 3,
+            "evidence_text": "Chapter III of SEBI’s Master Circular dated May 10, 2024 for Custodians"
+        },
+        {
+            "title": "Gazette notification",
+            "document_type": "notification",
+            "identifier": null,
+            "date": "September 18, 2025",
+            "source_page": 4,
+            "evidence_text": "Gazette notification dated September 18, 2025"
+        },
+        {
+            "title": "Custodian Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 19B",
+            "date": null,
+            "source_page": 4,
+            "evidence_text": "Regulation 19B in the Custodian Regulations"
+        },
+        {
+            "title": "Custodian Master Circular",
+            "document_type": "master circular",
+            "identifier": "Chapter IV",
+            "date": null,
+            "source_page": 9,
+            "evidence_text": "Chapter IV of the Custodian Master Circular"
+        },
+        {
+            "title": "Securities and Exchange Board of India Act",
+            "document_type": "act",
+            "identifier": "Section 11(1)",
+            "date": "1992",
+            "source_page": 10,
+            "evidence_text": "Section 11(1) of the Securities and Exchange Board of India Act, 1992"
+        },
+        {
+            "title": "SEBI (Custodian) Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 9(f)",
+            "date": "1996",
+            "source_page": 10,
+            "evidence_text": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+        },
+                {
+            "title": "SEBI (Custodian) Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 13",
+            "date": "1996",
+            "source_page": 10,
+            "evidence_text": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+        },
+                {
+            "title": "SEBI (Custodian) Regulations",
+            "document_type": "regulation",
+            "identifier": "Regulation 19B",
+            "date": "1996",
+            "source_page": 10,
+            "evidence_text": "Regulations 9(f), 13 and 19B of SEBI (Custodian) Regulations, 1996"
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+{
+  "extraction_metrics": {
+    "precision": 0.875,
+    "recall": 0.8235,
+    "f1": 0.8485,
+    "tp": 14,
+    "fp": 2,
+    "fn": 3,
+    "total_predictions": 16,
+    "total_gold": 17,
+    "matching_strategy": "reference_based (page + fuzzy title + fuzzy identifier)",
+    "title_threshold": 85.0,
+    "identifier_threshold": 92.0
+  },
+  "field_metrics": {
+    "field_accuracies": {
+      "title": {
+        "accuracy": 0.8571,
+        "correct": 12,
+        "total_matched": 14
+      },
+      "document_type": {
+        "accuracy": 0.9286,
+        "correct": 13,
+        "total_matched": 14
+      },
+      "identifier": {
+        "accuracy": 0.8571,
+        "correct": 12,
+        "total_matched": 14
+      },
+      "date": {
+        "accuracy": 1.0,
+        "correct": 14,
+        "total_matched": 14
+      },
+      "source_page": {
+        "accuracy": 1.0,
+        "correct": 14,
+        "total_matched": 14
+      }
+    },
+    "note": "Computed on matched reference pairs only"
+  },
+  "candidate_detector_metrics": {
+    "precision": 0.8571,
+    "recall": 1.0,
+    "f1": 0.9231,
+    "tp": 6,
+    "fp": 1,
+    "fn": 0,
+    "candidate_pages_count": 7,
+    "gold_pages_count": 6,
+    "total_pages": 10,
+    "page_reduction": 0.3,
+    "missed_reference_pages": []
+  },
+  "error_analysis": {
+    "false_positives": [
+      {
+        "title": "Master Circular for Custodians",
+        "identifier": "Chapter III",
+        "page": 3,
+        "evidence": "Chapter III of SEBI’s Master Circular dated May 10, 2024 for Custodians"
+      },
+      {
+        "title": "Circular",
+        "identifier": "CIR/MIRSD/24/2011",
+        "page": 3,
+        "evidence": "SEBI Circular CIR/MIRSD/24/2011 dated 15 Dec 2011"
+      }
+    ],
+    "false_negatives": [
+      {
+        "title": "SEBI Circular",
+        "identifier": "Circular CIR/MIRSD/24/2011",
+        "page": 3,
+        "evidence": "SEBI Circular CIR/MIRSD/24/2011 dated 15 Dec 2011"
+      },
+      {
+        "title": "SEBI’s Master Circular",
+        "identifier": "Chapter III",
+        "page": 3,
+        "evidence": "Chapter III of SEBI’s Master Circular dated May 10, 2024 for Custodians"
+      },
+      {
+        "title": "Custodian Regulations",
+        "identifier": null,
+        "page": 2,
+        "evidence": "under the Custodian Regulations"
+      }
+    ],
+    "false_positives_count": 2,
+    "false_negatives_count": 3,
+    "field_mismatches": {
+      "title": [
+        {
+          "predicted": "Notification",
+          "gold": "Gazette notification",
+          "page": 4
+        },
+        {
+          "predicted": "Circular",
+          "gold": "SEBI Circular",
+          "page": 3
+        }
+      ],
+      "document_type": [
+        {
+          "predicted": "circular",
+          "gold": "master circular",
+          "page": 9
+        }
+      ],
+      "identifier": [
+        {
+          "predicted": "Regulations 9(f)",
+          "gold": "Regulation 9(f)",
+          "page": 10
+        },
+        {
+          "predicted": "Circular no. CIR/MIRSD/5/2013",
+          "gold": "Circular CIR/MIRSD/5/2013",
+          "page": 3
+        }
+      ]
+    },
+    "field_mismatch_counts": {
+      "title": 2,
+      "document_type": 1,
+      "identifier": 2
+    }
+  }
+}
